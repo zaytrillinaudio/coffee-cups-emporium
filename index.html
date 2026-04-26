@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Cups Emporium</title>
+  <!-- Link to the site stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page header with site title and navigation menu -->
+  <header>
+    <div class="container">
+      <h1 class="logo">Coffee Cups Emporium</h1>
+      <nav class="navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section with a featured image and call‑to‑action -->
+  <section id="home" class="hero">
+    <img class="hero-image" src="images/steaming_coffee_cup.png" alt="Steaming coffee cup">
+    <div class="hero-content">
+      <h2>Start your day with the perfect cup</h2>
+      <p>Explore our curated selection of stylish coffee cups and mugs.</p>
+      <a href="#products" class="btn primary-btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products section showcasing featured items -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="product-grid">
+        <!-- Product card 1 -->
+        <div class="product-card">
+          <img src="images/coffee_cup_above.jpg" alt="Coffee cup seen from above">
+          <h3>Handcrafted Ceramic Cup</h3>
+          <p class="description">Beautiful ceramic cup with an elegant design, perfect for savoring your morning coffee.</p>
+          <span class="price">$12.00</span>
+          <a href="#" class="btn secondary-btn">Add to Cart</a>
+        </div>
+        <!-- Product card 2 -->
+        <div class="product-card">
+          <img src="images/coffee_mugs_cups.jpg" alt="Classic coffee mugs">
+          <h3>Classic Coffee Mugs</h3>
+          <p class="description">Set of two classic mugs with ergonomic handles.</p>
+          <span class="price">$18.00</span>
+          <a href="#" class="btn secondary-btn">Add to Cart</a>
+        </div>
+        <!-- Additional product cards can be added here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About section with company information -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <p>Coffee Cups Emporium is passionate about enhancing your coffee experience. We provide high‑quality cups and mugs that bring warmth and style to every sip. Our products are crafted with care using durable materials, ensuring they stand up to everyday use while looking fantastic on your table.</p>
+      <p>Whether you’re looking for a gift or a new favorite mug for yourself, we have something for everyone. Explore our collection and find the perfect companion for your coffee moments.</p>
+    </div>
+  </section>
+
+  <!-- Contact section with a simple form -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <p>If you have any questions or would like to work with us, feel free to reach out at <a href="mailto:info@coffeecupemporium.com">info@coffeecupemporium.com</a> or use the form below.</p>
+      <form class="contact-form" action="" method="post" onsubmit="event.preventDefault(); alert('Thank you for reaching out!');">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Site footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Coffee Cups Emporium. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
